@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="لوميرا - حلويات فاخرة نسائية. شوكولاتة وكوكيز راقية مصنوعة بأجود المكونات في المغرب. اطلبي الآن واستمتعي بالفخامة.">
+    <title>لوميرا | حلويات فاخرة نسائية • المغرب</title>
+    
+    <!-- Google Fonts - Amiri (elegant serif) + Cairo (modern Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cairo:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cairo:wght@400;600;700&amp;display=swap');
+        
+        :root {
+            --gold: #C9A962;
+            --rose: #E8B4BC;
+            --cream: #FDF8F3;
+            --charcoal: #2C2522;
+            --soft-pink: #F5E6EB;
+        }
+        
+        body {
+            font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+        }
+        
+        .heading-serif {
+            font-family: 'Amiri', Georgia, serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .luxury-gradient {
+            background: linear-gradient(135deg, #FDF8F3 0%, #F5E6EB 50%, #FDF8F3 100%);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(90deg, #C9A962, #E8D5A3, #C9A962);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            line-height: 1.1;
+            font-weight: 700;
+            color: #2C2522;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            right: 0;
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(to left, #C9A962, transparent);
+        }
+
+        .luxury-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid #E8D5A3;
+        }
+        
+        .luxury-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgb(201 169 98 / 0.15), 
+                       0 10px 10px -6px rgb(201 169 98 / 0.1);
+            border-color: #C9A962;
+        }
+
+        .gold-btn {
+            background: linear-gradient(135deg, #C9A962, #B8975A);
+            color: white;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgb(201 169 98 / 0.3);
+        }
+        
+        .gold-btn:hover {
+            background: linear-gradient(135deg, #B8975A, #C9A962);
+            transform: translateY(-2px);
+            box-shadow: 0 20px 25px -5px rgb(201 169 98 / 0.4);
+        }
+
+        .product-img {
+            transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), 
+                       box-shadow 0.4s ease;
+        }
+        
+        .luxury-card:hover .product-img {
+            transform: scale(1.08);
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1.5px;
+            bottom: -2px;
+            right: 0;
+            background: #C9A962;
+            transition: width 0.4s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .form-input {
+            transition: all 0.3s ease;
+            border: 1.5px solid #E8D5A3;
+        }
+        
+        .form-input:focus {
+            border-color: #C9A962;
+            box-shadow: 0 0 0 3px rgba(201, 169, 98, 0.15);
+            outline: none;
+        }
+
+        .modal {
+            animation: modalPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes modalPop {
+            from {
+                opacity: 0;
+                transform: scale(0.8) translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .elegant-shadow {
+            box-shadow: 0 10px 30px -15px rgb(44 37 34 / 0.2);
+        }
+
+        .feminine-bg {
+            background-image: 
+                radial-gradient(circle at 25% 30%, rgba(232, 180, 188, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 75% 70%, rgba(201, 169, 98, 0.06) 0%, transparent 60%);
+        }
+
+        .price-tag {
+            font-family: 'Amiri', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #C9A962;
+        }
+
+        .nav-active {
+            color: #C9A962;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="bg-[#FDF8F3] text-[#2C2522] overflow-x-hidden">
+    <!-- NAV / HEADER -->
+    <nav class="bg-white/95 backdrop-blur-lg border-b border-[#E8D5A3]/60 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="px-6 md:px-10 flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#C9A962] to-[#B8975A] flex items-center justify-center shadow-inner">
+                        <i class="fa-solid fa-gem text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="heading-serif text-4xl font-bold tracking-tighter text-[#2C2522]">لوميرا</span>
+                        <span class="block text-[10px] text-[#C9A962] -mt-1 tracking-[3px] font-medium">EST 2024</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-x-9 text-sm font-medium">
+                    <a href="#chocolates" class="nav-link text-[#2C2522] hover:text-[#C9A962]">الشوكولاتة</a>
+                    <a href="#cookies" class="nav-link text-[#2C2522] hover:text-[#C9A962]">الكوكيز</a>
+                    <a href="#features" class="nav-link text-[#2C2522] hover:text-[#C9A962]">المميزات</a>
+                    <a href="#order" class="nav-link text-[#2C2522] hover:text-[#C9A962]">اطلبي الآن</a>
+                </div>
+
+                <!-- Right side -->
+                <div class="flex items-center gap-x-4">
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/212612345678" target="_blank" 
+                       class="hidden md:flex items-center gap-x-2 px-5 py-2.5 rounded-3xl bg-[#25D366] text-white text-sm font-semibold hover:bg-[#1DA851] transition-all active:scale-[0.985]">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>واتساب</span>
+                    </a>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn"
+                            class="md:hidden w-11 h-11 flex items-center justify-center text-[#2C2522] hover:text-[#C9A962] transition-colors">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-[#E8D5A3]">
+            <div class="px-6 py-6 flex flex-col gap-y-4 text-sm font-medium">
+                <a href="#chocolates" class="py-3 px-4 hover:bg-[#F5E6EB] rounded-2xl transition-colors">تشكيلة الشوكولاتة</a>
+                <a href="#cookies" class="py-3 px-4 hover:bg-[#F5E6EB] rounded-2xl transition-colors">تشكيلة الكوكيز</a>
+                <a href="#features" class="py-3 px-4 hover:bg-[#F5E6EB] rounded-2xl transition-colors">لماذا لوميرا؟</a>
+                <a href="#order" class="py-3 px-4 hover:bg-[#F5E6EB] rounded-2xl transition-colors">نموذج الطلب</a>
+                
+                <div class="pt-4 border-t border-[#E8D5A3]">
+                    <a href="https://wa.me/212612345678" target="_blank" 
+                       class="flex items-center justify-center gap-x-2 w-full py-3.5 bg-[#25D366] text-white rounded-3xl font-semibold">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>تواصلي عبر واتساب</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-[100dvh] flex items-center luxury-gradient feminine-bg overflow-hidden">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-10 pt-16 pb-12 md:pt-0">
+            <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
+                
+                <!-- Hero Content -->
+                <div class="md:col-span-7 lg:col-span-7 max-w-2xl">
+                    <div class="inline-flex items-center gap-x-2 px-5 py-1.5 rounded-full bg-white/70 backdrop-blur border border-[#E8D5A3] mb-6">
+                        <div class="w-2 h-2 bg-[#C9A962] rounded-full animate-pulse"></div>
+                        <span class="text-xs tracking-[1.5px] font-semibold text-[#C9A962]">المغرب • 2026</span>
+                    </div>
+                    
+                    <h1 class="heading-serif text-[3.1rem] md:text-[4.25rem] leading-[1.05] tracking-tighter text-balance mb-6">
+                        حيث يصبح<br>
+                        <span class="gold-gradient">الذوق</span><br>
+                        فنًا أنثويًا راقيًا
+                    </h1>
+                    
+                    <p class="text-xl md:text-2xl text-[#4A3F3F] leading-tight max-w-lg mb-9 font-light">
+                        شوكولاتة وكوكيز فاخرة مصنوعة يدويًا<br>
+                        بأجود المكونات للمرأة المغربية الأنيقة
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="document.getElementById('chocolates').scrollIntoView({ behavior: 'smooth' })" 
+                                class="gold-btn px-10 py-4 text-base rounded-3xl flex items-center justify-center gap-x-3 group">
+                            <span>اكتشفي تشكيلتنا</span>
+                            <i class="fa-solid fa-arrow-left group-active:-translate-x-1 transition"></i>
+                        </button>
+                        
+                        <button onclick="document.getElementById('order').scrollIntoView({ behavior: 'smooth' })" 
+                                class="px-8 py-4 border-2 border-[#C9A962] text-[#C9A962] hover:bg-[#C9A962] hover:text-white transition-all rounded-3xl flex items-center justify-center gap-x-2 text-base font-semibold">
+                            <span>اطلبي الآن</span>
+                        </button>
+                    </div>
+                    
+                    <div class="flex items-center gap-x-6 mt-10 text-sm">
+                        <div class="flex -space-x-3">
+                            <div class="w-8 h-8 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=64&h=64&fit=crop" class="w-full h-full object-cover"></div>
+                            <div class="w-8 h-8 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1580489944761-09f5c4f4c8a3?w=64&h=64&fit=crop" class="w-full h-full object-cover"></div>
+                            <div class="w-8 h-8 rounded-full border-2 border-white overflow-hidden"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=64&h=64&fit=crop" class="w-full h-full object-cover"></div>
+                        </div>
+                        <div class="text-xs text-[#6B5F5F]">
+                            <span class="font-semibold text-[#2C2522]">+١٢٨٠</span> سيدة سعيدة<br>
+                            <span class="text-[#C9A962]">في المغرب</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Visual -->
+                <div class="md:col-span-5 lg:col-span-5 relative hidden md:block">
+                    <div class="relative">
+                        <div class="absolute -inset-6 bg-gradient-to-br from-[#C9A962]/10 to-transparent rounded-[4rem]"></div>
+                        <img src="https://images.unsplash.com/photo-1606313561346-3b5c3f4c5f5e?w=800&h=900&fit=crop" 
+                             alt="علبة شوكولاتة فاخرة لوميرا"
+                             class="rounded-[3rem] shadow-2xl elegant-shadow w-full max-h-[620px] object-cover border border-[#E8D5A3]">
+                        
+                        <!-- Floating badge -->
+                        <div class="absolute -bottom-6 -right-6 bg-white px-7 py-4 rounded-3xl shadow-xl border border-[#E8D5A3]">
+                            <div class="flex items-center gap-x-3">
+                                <div>
+                                    <div class="text-xs text-[#6B5F5F]">مُنذ</div>
+                                    <div class="font-bold text-lg text-[#2C2522]">٢٠٢٤</div>
+                                </div>
+                                <div class="w-px h-9 bg-[#E8D5A3]"></div>
+                                <div>
+                                    <div class="flex text-[#C9A962]">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star-half-stroke"></i>
+                                    </div>
+                                    <div class="text-xs font-semibold">٤.٩٨ / ٥</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-y-1 text-xs tracking-widest text-[#6B5F5F]">
+            <span>اكتشفي المزيد</span>
+            <i class="fa-solid fa-chevron-down animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- CHOCOLATES SECTION -->
+    <section id="chocolates" class="max-w-screen-2xl mx-auto px-6 md:px-10 pt-20 pb-16">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-10">
+            <div>
+                <div class="uppercase tracking-[3px] text-xs font-semibold text-[#C9A962]">التميز في كل قطعة</div>
+                <h2 class="section-title text-5xl">تشكيلة الشوكولاتة الفاخرة</h2>
+            </div>
+            <p class="max-w-xs mt-4 md:mt-0 text-[#6B5F5F]">مصنوعة يدويًا من أجود أنواع الكاكاو البلجيكي والمكونات الطبيعية</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Chocolate 1 -->
+            <div class="luxury-card bg-white rounded-3xl overflow-hidden group">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1511381939415-4f6a3a8a2a3e?w=600&h=600&fit=crop" 
+                         alt="ترافل الورد الذهبي - شوكولاتة فاخرة" 
+                         class="product-img w-full h-full object-cover">
+                    <div class="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute top-5 right-5 bg-white/90 text-[#C9A962] text-xs font-bold px-4 py-1 rounded-full flex items-center gap-x-1">
+                        <i class="fa-solid fa-gem text-sm"></i>
+                        <span>الأكثر مبيعًا</span>
+                    </div>
+                </div>
+                <div class="p-7">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="font-bold text-2xl heading-serif">ترافل الورد الذهبي</h3>
+                            <p class="text-sm text-[#6B5F5F]">١٢ قطعة</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="price-tag">١٤٥</span>
+                            <span class="text-xs text-[#6B5F5F]">درهم</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-[#4A3F3F] leading-relaxed mb-6">شوكولاتة داكنة فاخرة محشوة بكريم الورد الطبيعي ومغطاة بورق ذهب صالح للأكل.</p>
+                    
+                    <button onclick="selectProductAndScroll('ترافل الورد الذهبي - ١٤٥ درهم')" 
+                            class="w-full py-3.5 border border-[#C9A962] hover:bg-[#C9A962] hover:text-white transition-all text-sm font-bold rounded-2xl flex items-center justify-center gap-x-2 group-hover:bg-[#C9A962] group-hover:text-white">
+                        <span>اطلبي الآن</span>
+                        <i class="fa-solid fa-arrow-left text-xs group-hover:-translate-x-0.5 transition"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Chocolate 2 -->
+            <div class="luxury-card bg-white rounded-3xl overflow-hidden group">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4cb0d?w=600&h=600&fit=crop" 
+                         alt="برالين اللوز المكرمل - شوكولاتة فاخرة" 
+                         class="product-img w-full h-full object-cover">
+                    <div class="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <div class="p-7">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="font-bold text-2xl heading-serif">برالين اللوز المكرمل</h3>
+                            <p class="text-sm text-[#6B5F5F]">٩ قطعة</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="price-tag">١١٠</span>
+                            <span class="text-xs text-[#6B5F5F]">درهم</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-[#4A3F3F] leading-relaxed mb-6">لوز محمص مكرمل داخل شوكولاتة بلجيكية فاخرة مع لمسة من الفانيليا المدغشقرية.</p>
+                    
+                    <button onclick="selectProductAndScroll('برالين اللوز المكرمل - ١١٠ درهم')" 
+                            class="w-full py-3.5 border border-[#C9A962] hover:bg-[#C9A962] hover:text-white transition-all text-sm font-bold rounded-2xl flex items-center justify-center gap-x-2">
+                        <span>اطلبي الآن</span>
+                        <i class="fa-solid fa-arrow-left text-xs transition"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Chocolate 3 -->
+            <div class="luxury-card bg-white rounded-3xl overflow-hidden group">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=600&h=600&fit=crop" 
+                         alt="شوكولاتة الياسمين الكريمية - شوكولاتة فاخرة" 
+                         class="product-img w-full h-full object-cover">
+                    <div class="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <div class="p-7">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="font-bold text-2xl heading-serif">شوكولاتة الياسمين الكريمية</h3>
+                            <p class="text-sm text-[#6B5F5F]">١٥ قطعة</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="price-tag">١٣٠</span>
+                            <span class="text-xs text-[#6B5F5F]">درهم</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-[#4A3F3F] leading-relaxed mb-6">شوكولاتة بيضاء ناعمة بنكهة الياسمين الطبيعي والفانيليا مع لمسة من الورد الدمشقي.</p>
+                    
+                    <button onclick="selectProductAndScroll('شوكولاتة الياسمين الكريمية - ١٣٠ درهم')" 
+                            class="w-full py-3.5 border border-[#C9A962] hover:bg-[#C9A962] hover:text-white transition-all text-sm font-bold rounded-2xl flex items-center justify-center gap-x-2">
+                        <span>اطلبي الآن</span>
+                        <i class="fa-solid fa-arrow-left text-xs transition"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COOKIES SECTION -->
+    <section id="cookies" class="max-w-screen-2xl mx-auto px-6 md:px-10 py-16 bg-white border-y border-[#E8D5A3]">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-10">
+            <div>
+                <div class="uppercase tracking-[3px] text-xs font-semibold text-[#C9A962]">القرمشة الملكية</div>
+                <h2 class="section-title text-5xl">تشكيلة الكوكيز المميزة</h2>
+            </div>
+            <p class="max-w-xs mt-4 md:mt-0 text-[#6B5F5F]">مخبوزة يوميًا بزبدة فرنسية ومكسرات مختارة بعناية</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Cookie 1 -->
+            <div class="luxury-card bg-[#FDF8F3] rounded-3xl overflow-hidden group">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&h=600&fit=crop" 
+                         alt="كوكيز الشوكولاتة الذهبية" 
+                         class="product-img w-full h-full object-cover">
+                </div>
+                <div class="p-7">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="font-bold text-2xl heading-serif">كوكيز الشوكولاتة الذهبية</h3>
+                            <p class="text-sm text-[#6B5F5F]">٦ قطع كبيرة</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="price-tag">٨٥</span>
+                            <span class="text-xs text-[#6B5F5F]">درهم</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-[#4A3F3F] leading-relaxed mb-6">كوكيز مقرمشة من الخارج طرية من الداخل مع قطع شوكولاتة بلجيكية فاخرة ولمسة ذهبية.</p>
+                    
+                    <button onclick="selectProductAndScroll('كوكيز الشوكولاتة الذهبية - ٨٥ درهم')" 
+                            class="w-full py-3.5 border border-[#C9A962] hover:bg-[#C9A962] hover:text-white transition-all text-sm font-bold rounded-2xl flex items-center justify-center gap-x-2">
+                        <span>اطلبي الآن</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Cookie 2 -->
+            <div class="luxury-card bg-[#FDF8F3] rounded-3xl overflow-hidden group">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1555507036-fd4f1f1e9a7e?w=600&h=600&fit=crop" 
+                         alt="كوكيز الورد والفستق" 
+                         class="product-img w-full h-full object-cover">
+                </div>
+                <div class="p-7">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="font-bold text-2xl heading-serif">كوكيز الورد والفستق</h3>
+                            <p class="text-sm text-[#6B5F5F]">٦ قطع كبيرة</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="price-tag">٩٥</span>
+                            <span class="text-xs text-[#6B5F5F]">درهم</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-[#4A3F3F] leading-relaxed mb-6">كوكيز هشة بنكهة ماء الورد الدمشقي والفستق الحلبي المحمص مع لمسة من الزعفران.</p>
+                    
+                    <button onclick="selectProductAndScroll('كوكيز الورد والفستق - ٩٥ درهم')" 
+                            class="w-full py-3.5 border border-[#C9A962] hover:bg-[#C9A962] hover:text-white transition-all text-sm font-bold rounded-2xl flex items-center justify-center gap-x-2">
+                        <span>اطلبي الآن</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Cookie 3 -->
+            <div class="luxury-card bg-[#FDF8F3] rounded-3xl overflow-hidden group">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=600&h=600&fit=crop" 
+                         alt="كوكيز المكسرات الملكية" 
+                         class="product-img w-full h-full object-cover">
+                </div>
+                <div class="p-7">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="font-bold text-2xl heading-serif">كوكيز المكسرات الملكية</h3>
+                            <p class="text-sm text-[#6B5F5F]">٨ قطع</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="price-tag">٧٥</span>
+                            <span class="text-xs text-[#6B5F5F]">درهم</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-[#4A3F3F] leading-relaxed mb-6">مزيج فاخر من اللوز والجوز والكاجو المحمص مع شوكولاتة داكنة ٧٠٪ ولمسة عسل الزعتر.</p>
+                    
+                    <button onclick="selectProductAndScroll('كوكيز المكسرات الملكية - ٧٥ درهم')" 
+                            class="w-full py-3.5 border border-[#C9A962] hover:bg-[#C9A962] hover:text-white transition-all text-sm font-bold rounded-2xl flex items-center justify-center gap-x-2">
+                        <span>اطلبي الآن</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES / WHY LUMIRA -->
+    <section id="features" class="max-w-screen-2xl mx-auto px-6 md:px-10 py-20">
+        <div class="text-center mb-14">
+            <div class="inline-block px-6 py-1.5 rounded-full bg-[#F5E6EB] text-[#C9A962] text-xs tracking-widest font-bold mb-4">الوعد الذي نفي به</div>
+            <h2 class="section-title text-5xl mx-auto">لماذا تختارين لوميرا؟</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            <!-- Feature 1 -->
+            <div class="text-center px-8 py-10 bg-white rounded-3xl border border-[#E8D5A3] luxury-card">
+                <div class="mx-auto w-20 h-20 flex items-center justify-center bg-gradient-to-br from-[#C9A962] to-[#B8975A] text-white rounded-2xl mb-8 shadow-inner">
+                    <i class="fa-solid fa-truck text-4xl"></i>
+                </div>
+                <h3 class="font-bold text-2xl mb-4 heading-serif">توصيل مجاني</h3>
+                <p class="text-[#6B5F5F] leading-relaxed">توصيل مجاني إلى جميع المدن المغربية خلال ٢٤-٤٨ ساعة في علبة أنيقة محكمة الإغلاق.</p>
+            </div>
+            
+            <!-- Feature 2 -->
+            <div class="text-center px-8 py-10 bg-white rounded-3xl border border-[#E8D5A3] luxury-card">
+                <div class="mx-auto w-20 h-20 flex items-center justify-center bg-gradient-to-br from-[#C9A962] to-[#B8975A] text-white rounded-2xl mb-8 shadow-inner">
+                    <i class="fa-solid fa-hand-holding-heart text-4xl"></i>
+                </div>
+                <h3 class="font-bold text-2xl mb-4 heading-serif">عناية خاصة</h3>
+                <p class="text-[#6B5F5F] leading-relaxed">كل طلب يُجهز يدويًا بعناية فائقة مع بطاقة تهنئة مخصصة وتغليف فاخر يليق بكِ.</p>
+            </div>
+            
+            <!-- Feature 3 -->
+            <div class="text-center px-8 py-10 bg-white rounded-3xl border border-[#E8D5A3] luxury-card">
+                <div class="mx-auto w-20 h-20 flex items-center justify-center bg-gradient-to-br from-[#C9A962] to-[#B8975A] text-white rounded-2xl mb-8 shadow-inner">
+                    <i class="fa-solid fa-award text-4xl"></i>
+                </div>
+                <h3 class="font-bold text-2xl mb-4 heading-serif">جودة لا تضاهى</h3>
+                <p class="text-[#6B5F5F] leading-relaxed">نستخدم فقط أجود الكاكاو البلجيكي، الزبدة الفرنسية، والمكسرات المستوردة مباشرة من مصادرها.</p>
+            </div>
+        </div>
+        
+        <div class="text-center mt-12">
+            <div class="inline-flex items-center gap-x-2 text-sm bg-white border border-[#E8D5A3] px-6 py-3 rounded-3xl">
+                <i class="fa-solid fa-shield-halved text-[#C9A962]"></i>
+                <span class="font-semibold">ضمان الرضا ١٠٠٪ أو إعادة الطلب مجانًا</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEAD FORM / ORDER SECTION -->
+    <section id="order" class="max-w-screen-2xl mx-auto px-6 md:px-10 py-16 bg-gradient-to-b from-white to-[#FDF8F3]">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-10">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#C9A962] to-[#B8975A] text-white rounded-2xl mb-6 shadow-inner">
+                    <i class="fa-solid fa-shopping-bag text-4xl"></i>
+                </div>
+                <h2 class="heading-serif text-5xl mb-3">اطلبي الآن</h2>
+                <p class="text-xl text-[#6B5F5F]">املئي النموذج وسيتواصل معك فريقنا خلال ساعات قليلة للتأكيد والتوصيل</p>
+            </div>
+            
+            <div class="bg-white p-9 md:p-12 rounded-3xl border border-[#E8D5A3] shadow-xl">
+                <form id="order-form" onsubmit="handleOrderSubmit(event)">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        
+                        <!-- Product Selection -->
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-semibold mb-2 text-[#4A3F3F]">اختري المنتج المرغوب</label>
+                            <select id="product-select" required
+                                    class="form-input w-full px-5 py-3.5 rounded-2xl text-base bg-white">
+                                <option value="">— اختري من التشكيلة —</option>
+                                <option value="ترافل الورد الذهبي - ١٤٥ درهم">ترافل الورد الذهبي — ١٤٥ درهم</option>
+                                <option value="برالين اللوز المكرمل - ١١٠ درهم">برالين اللوز المكرمل — ١١٠ درهم</option>
+                                <option value="شوكولاتة الياسمين الكريمية - ١٣٠ درهم">شوكولاتة الياسمين الكريمية — ١٣٠ درهم</option>
+                                <option value="كوكيز الشوكولاتة الذهبية - ٨٥ درهم">كوكيز الشوكولاتة الذهبية — ٨٥ درهم</option>
+                                <option value="كوكيز الورد والفستق - ٩٥ درهم">كوكيز الورد والفستق — ٩٥ درهم</option>
+                                <option value="كوكيز المكسرات الملكية - ٧٥ درهم">كوكيز المكسرات الملكية — ٧٥ درهم</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Quantity -->
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-[#4A3F3F]">الكمية</label>
+                            <div class="flex items-center gap-x-3">
+                                <button type="button" onclick="changeQuantity(-1)" 
+                                        class="w-12 h-12 flex items-center justify-center border border-[#E8D5A3] hover:bg-[#F5E6EB] active:bg-[#E8D5A3] transition rounded-2xl text-xl font-light">−</button>
+                                <input type="number" id="quantity" value="1" min="1" max="20" 
+                                       class="form-input w-20 text-center px-4 py-3 rounded-2xl text-xl font-bold">
+                                <button type="button" onclick="changeQuantity(1)" 
+                                        class="w-12 h-12 flex items-center justify-center border border-[#E8D5A3] hover:bg-[#F5E6EB] active:bg-[#E8D5A3] transition rounded-2xl text-xl font-light">+</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Full Name -->
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-[#4A3F3F]">الاسم الكامل</label>
+                            <input type="text" id="full-name" required placeholder="مثال: سارة بنعلي" 
+                                   class="form-input w-full px-5 py-3.5 rounded-2xl">
+                        </div>
+                        
+                        <!-- City -->
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-[#4A3F3F]">المدينة</label>
+                            <select id="city" required class="form-input w-full px-5 py-3.5 rounded-2xl text-base">
+                                <option value="">اختري المدينة</option>
+                                <option value="الدار البيضاء">الدار البيضاء</option>
+                                <option value="الرباط">الرباط</option>
+                                <option value="مراكش">مراكش</option>
+                                <option value="فاس">فاس</option>
+                                <option value="طنجة">طنجة</option>
+                                <option value="أكادير">أكادير</option>
+                                <option value="مكناس">مكناس</option>
+                                <option value="وجدة">وجدة</option>
+                                <option value="القنيطرة">القنيطرة</option>
+                                <option value="تطوان">تطوان</option>
+                                <option value="أخرى">مدينة أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Neighborhood -->
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-semibold mb-2 text-[#4A3F3F]">الحي / العنوان التفصيلي (اختياري)</label>
+                            <input type="text" id="neighborhood" placeholder="مثال: حي الرياض، شارع محمد الخامس" 
+                                   class="form-input w-full px-5 py-3.5 rounded-2xl">
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-semibold mb-2 text-[#4A3F3F]">رقم الهاتف (واتساب)</label>
+                            <div class="relative">
+                                <div class="absolute inset-y-0 right-0 flex items-center pr-5 text-[#C9A962]">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <input type="tel" id="phone" required placeholder="+212 6 12 34 56 78" 
+                                       class="form-input w-full px-5 py-3.5 pr-14 rounded-2xl" value="+212 ">
+                            </div>
+                            <p class="text-xs text-[#8B7F7F] mt-1.5">سيتم التواصل معك عبر واتساب للتأكيد</p>
+                        </div>
+                        
+                    </div>
+                    
+                    <!-- Notes -->
+                    <div class="mt-6">
+                        <label class="block text-sm font-semibold mb-2 text-[#4A3F3F]">ملاحظات إضافية (اختياري)</label>
+                        <textarea id="notes" rows="3" placeholder="مثال: أرغب بتغليف خاص للهدية، أو تاريخ التسليم المفضل..." 
+                                  class="form-input w-full px-5 py-3.5 rounded-2xl resize-y"></textarea>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="gold-btn mt-8 w-full py-4 text-lg rounded-3xl flex items-center justify-center gap-x-3 font-bold text-base tracking-wider">
+                        <span>تأكيد الطلب</span>
+                        <i class="fa-solid fa-check-circle text-xl"></i>
+                    </button>
+                    
+                    <div class="text-center mt-5 text-xs text-[#8B7F7F]">
+                        <i class="fa-solid fa-lock mr-1.5"></i>
+                        معلوماتك محمية وسرية تمامًا
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="bg-[#2C2522] py-5 text-white text-xs">
+        <div class="max-w-screen-2xl mx-auto px-6 flex flex-wrap justify-center items-center gap-x-8 gap-y-3 text-center">
+            <div class="flex items-center gap-x-2">
+                <i class="fa-solid fa-check-double text-[#C9A962]"></i>
+                <span>أكثر من ١٢٨٠ طلب مكتمل</span>
+            </div>
+            <div class="hidden md:block w-px h-3 bg-white/30"></div>
+            <div>توصيل سريع في ٢٤ ساعة</div>
+            <div class="hidden md:block w-px h-3 bg-white/30"></div>
+            <div>دعم واتساب يوميًا ٨ صباحًا - ١٠ مساءً</div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2C2522] text-white/90 pt-16 pb-8">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-10 grid md:grid-cols-12 gap-y-12">
+            
+            <div class="md:col-span-5">
+                <div class="flex items-center gap-x-3 mb-6">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#C9A962] to-[#B8975A] flex items-center justify-center">
+                        <i class="fa-solid fa-gem text-white"></i>
+                    </div>
+                    <span class="heading-serif text-3xl font-bold tracking-tight">لوميرا</span>
+                </div>
+                
+                <p class="max-w-xs text-white/70 leading-relaxed text-sm">
+                    حلويات فاخرة مصنوعة بحب للمرأة المغربية الأنيقة منذ ٢٠٢٤.
+                </p>
+                
+                <div class="flex gap-x-5 mt-8">
+                    <a href="#" class="w-11 h-11 flex items-center justify-center border border-white/20 hover:bg-white/10 rounded-2xl transition"><i class="fa-brands fa-instagram text-xl"></i></a>
+                    <a href="#" class="w-11 h-11 flex items-center justify-center border border-white/20 hover:bg-white/10 rounded-2xl transition"><i class="fa-brands fa-facebook-f text-xl"></i></a>
+                    <a href="https://wa.me/212612345678" class="w-11 h-11 flex items-center justify-center border border-white/20 hover:bg-white/10 rounded-2xl transition"><i class="fa-brands fa-whatsapp text-xl"></i></a>
+                </div>
+            </div>
+            
+            <div class="md:col-span-3 text-sm">
+                <div class="font-bold tracking-wider text-white mb-4">الروابط السريعة</div>
+                <div class="flex flex-col gap-y-2.5 text-white/70">
+                    <a href="#chocolates" class="hover:text-white transition">تشكيلة الشوكولاتة</a>
+                    <a href="#cookies" class="hover:text-white transition">تشكيلة الكوكيز</a>
+                    <a href="#features" class="hover:text-white transition">لماذا لوميرا</a>
+                    <a href="#order" class="hover:text-white transition">نموذج الطلب</a>
+                </div>
+            </div>
+            
+            <div class="md:col-span-4 text-sm">
+                <div class="font-bold tracking-wider text-white mb-4">تواصلي معنا</div>
+                <div class="space-y-3 text-white/70">
+                    <div class="flex items-center gap-x-3">
+                        <i class="fa-solid fa-phone w-4"></i>
+                        <span>+212 6 12 34 56 78</span>
+                    </div>
+                    <div class="flex items-center gap-x-3">
+                        <i class="fa-solid fa-envelope w-4"></i>
+                        <span>hello@lumira.ma</span>
+                    </div>
+                    <div class="flex items-center gap-x-3">
+                        <i class="fa-solid fa-map-marker-alt w-4"></i>
+                        <span>الدار البيضاء، المغرب</span>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-white/10 text-xs text-white/50">
+                    © ٢٠٢٦ لوميرا. جميع الحقوق محفوظة.<br>
+                    صُنع بحب في المملكة المغربية
+                </div>
+            </div>
+            
+        </div>
+    </footer>
+
+    <!-- SUCCESS MODAL -->
+    <div id="success-modal" onclick="if (event.target.id === 'success-modal') hideSuccessModal()" 
+         class="hidden fixed inset-0 bg-black/60 backdrop-blur-sm z-[100] flex items-center justify-center p-6">
+        <div onclick="event.stopImmediatePropagation()" 
+             class="modal bg-white max-w-md w-full rounded-3xl overflow-hidden shadow-2xl border border-[#E8D5A3]">
+            
+            <div class="px-8 pt-9 pb-8 text-center">
+                <div class="mx-auto w-20 h-20 bg-gradient-to-br from-[#C9A962] to-[#B8975A] rounded-full flex items-center justify-center mb-7">
+                    <i class="fa-solid fa-check text-white text-5xl"></i>
+                </div>
+                
+                <h3 class="heading-serif text-3xl text-[#2C2522] mb-3">تم استلام طلبك بنجاح!</h3>
+                <p class="text-[#6B5F5F]">شكرًا لكِ. سيتواصل معك فريق لوميرا خلال ساعات قليلة عبر واتساب لتأكيد الطلب وترتيب التوصيل.</p>
+                
+                <div class="my-7 py-4 border-y border-[#E8D5A3] text-sm">
+                    <div class="flex justify-between text-xs text-[#8B7F7F]">
+                        <span>رقم الطلب</span>
+                        <span class="font-mono font-bold text-[#C9A962]" id="order-number"></span>
+                    </div>
+                </div>
+                
+                <button onclick="hideSuccessModal()" 
+                        class="gold-btn w-full py-4 text-sm font-bold rounded-2xl">العودة إلى الصفحة الرئيسية</button>
+            </div>
+            
+            <div class="bg-[#F5E6EB] px-8 py-4 text-center text-xs text-[#8B7F7F]">
+                يمكنك التواصل مباشرة عبر واتساب لأي استفسار
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind Configuration
+        function initTailwind() {
+            document.documentElement.style.setProperty('--accent-gold', '#C9A962');
+            
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            'serif-ar': ['Amiri', 'Georgia', 'serif'],
+                            'sans-ar': ['Cairo', 'system-ui', 'sans-serif']
+                        },
+                        colors: {
+                            'lux-gold': '#C9A962',
+                            'lux-rose': '#E8B4BC',
+                            'lux-cream': '#FDF8F3',
+                            'lux-charcoal': '#2C2522'
+                        }
+                    }
+                }
+            };
+        }
+        
+        // Mobile Menu Toggle
+        function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            
+            btn.addEventListener('click', () => {
+                if (menu.classList.contains('hidden')) {
+                    menu.classList.remove('hidden');
+                    btn.innerHTML = '<i class="fa-solid fa-times text-2xl"></i>';
+                } else {
+                    menu.classList.add('hidden');
+                    btn.innerHTML = '<i class="fa-solid fa-bars text-2xl"></i>';
+                }
+            });
+            
+            // Close menu when clicking nav links
+            menu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                    btn.innerHTML = '<i class="fa-solid fa-bars text-2xl"></i>';
+                });
+            });
+        }
+        
+        // Quantity controls
+        function changeQuantity(delta) {
+            const input = document.getElementById('quantity');
+            let val = parseInt(input.value) || 1;
+            val = Math.max(1, Math.min(20, val + delta));
+            input.value = val;
+        }
+        
+        // Select product and scroll to form
+        function selectProductAndScroll(productValue) {
+            const select = document.getElementById('product-select');
+            const formSection = document.getElementById('order');
+            
+            select.value = productValue;
+            
+            // Smooth scroll
+            formSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Highlight effect
+            setTimeout(() => {
+                select.classList.add('!border-[#C9A962]', '!shadow-[0_0_0_3px_rgba(201,169,98,0.25)]');
+                setTimeout(() => {
+                    select.classList.remove('!border-[#C9A962]', '!shadow-[0_0_0_3px_rgba(201,169,98,0.25)]');
+                }, 1800);
+            }, 800);
+        }
+        
+        // Form Submission Handler
+        function handleOrderSubmit(e) {
+            e.preventDefault();
+            
+            const form = document.getElementById('order-form');
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            // Loading state
+            submitBtn.innerHTML = `
+                <span class="flex items-center justify-center gap-x-3">
+                    <i class="fa-solid fa-spinner fa-spin"></i> 
+                    <span>جاري إرسال الطلب...</span>
+                </span>
+            `;
+            submitBtn.disabled = true;
+            
+            // Simulate processing (realistic delay)
+            setTimeout(() => {
+                // Generate fake order number
+                const orderNum = 'LM-' + Date.now().toString().slice(-8);
+                document.getElementById('order-number').textContent = orderNum;
+                
+                // Hide form, show success
+                form.reset();
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Show success modal
+                document.getElementById('success-modal').classList.remove('hidden');
+                document.getElementById('success-modal').classList.add('flex');
+                
+                // Optional: Log order data (for debugging / future backend)
+                console.log('%c[لوميرا] New Order Received:', 'color:#C9A962', {
+                    product: document.getElementById('product-select').value,
+                    quantity: document.getElementById('quantity').value,
+                    name: document.getElementById('full-name').value,
+                    city: document.getElementById('city').value,
+                    phone: document.getElementById('phone').value
+                });
+                
+            }, 1450);
+        }
+        
+        function hideSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+            
+            // Scroll back to top smoothly
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        // Keyboard accessibility + subtle enhancements
+        function initEnhancements() {
+            // Enter key on quantity
+            const qtyInput = document.getElementById('quantity');
+            if (qtyInput) {
+                qtyInput.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter') {
+                        e.preventDefault();
+                        document.getElementById('order-form').querySelector('button[type="submit"]').focus();
+                    }
+                });
+            }
+            
+            // Auto format phone number (Moroccan style)
+            const phoneInput = document.getElementById('phone');
+            if (phoneInput) {
+                phoneInput.addEventListener('input', function() {
+                    let val = this.value.replace(/\s/g, '');
+                    if (!val.startsWith('+212')) {
+                        if (val.startsWith('0')) val = '+212' + val.substring(1);
+                        else if (!val.startsWith('+')) val = '+212' + val;
+                    }
+                    // Format nicely
+                    if (val.length > 4) {
+                        val = val.replace(/(\+212)(\d{1})(\d{2})(\d{2})(\d{2})(\d{2})/, '$1 $2 $3 $4 $5 $6');
+                    }
+                    this.value = val;
+                });
+            }
+            
+            // Pre-select first product hint (optional UX)
+            setTimeout(() => {
+                const select = document.getElementById('product-select');
+                if (select && !select.value) {
+                    // Do nothing - keep empty for user choice
+                }
+            }, 3000);
+            
+            // Smooth scroll for all anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+            
+            // Easter egg: Logo click shows brand message
+            const logo = document.querySelector('nav .fa-gem');
+            if (logo) {
+                logo.style.cursor = 'pointer';
+                logo.addEventListener('click', () => {
+                    const msg = document.createElement('div');
+                    msg.className = 'fixed bottom-6 right-6 bg-[#C9A962] text-white px-6 py-3 rounded-2xl text-sm shadow-xl flex items-center gap-x-2 z-[200]';
+                    msg.innerHTML = `✨ <span>شكرًا لاختيارك لوميرا — الفخامة تبدأ من هنا</span>`;
+                    document.body.appendChild(msg);
+                    
+                    setTimeout(() => {
+                        msg.style.transition = 'all 0.4s';
+                        msg.style.opacity = '0';
+                        msg.style.transform = 'translateY(20px)';
+                        setTimeout(() => msg.remove(), 400);
+                    }, 2400);
+                });
+            }
+        }
+        
+        // Initialize everything
+        function initializeLuxurySite() {
+            initTailwind();
+            initMobileMenu();
+            initEnhancements();
+            
+            // Set initial quantity
+            const qty = document.getElementById('quantity');
+            if (qty) qty.value = '1';
+            
+            // Preload images hint (performance)
+            console.log('%c[لوميرا] Luxury e-commerce site initialized successfully. Ready for deployment on GitHub Pages / Netlify.', 'color:#C9A962; font-size:9px');
+            
+            // Optional: Show a subtle welcome toast on first load (disabled by default for clean UX)
+            // Uncomment if needed:
+            // setTimeout(() => { ... }, 4500);
+        }
+        
+        // Boot the site
+        window.onload = initializeLuxurySite;
+        
+        // Expose select function globally for console testing if needed
+        window.selectProduct = selectProductAndScroll;
+    </script>
+</body>
+</html>
